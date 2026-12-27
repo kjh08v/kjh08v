@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<!-- docs:contributing:e2ee5a17 -->
+## Contributing
+
+Contributions are welcome; small, well described changes are easiest to review.
+
+- Be responsive to review comments.
+- Follow the existing code style.
+- Update documentation when behavior changes.
+<!-- /docs:contributing:e2ee5a17 -->
